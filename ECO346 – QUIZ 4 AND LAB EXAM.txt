@@ -1,0 +1,110 @@
+ECO346 – QUIZ 4 AND LAB EXAM
+Registration Number: FA24-BED-073
+N = 73
+
+PART I  QUIZ 4 
+
+WORLD MAPS  ASSIGNMENT 3
+
+Q1. Focus Country
+Country number (k): 73
+Country name: Guinea
+
+Q2. 2023 Solar Share
+Focus country: Guinea
+2023 solar share: Approximately 0.8%
+Map unit after join: Yes
+
+Q3. Best Join Key
+Best key: ISO_A3_EH
+ISO_A3_EH matched the most map units (169) compared with 167 for ISO_A3 and 167 for ADM0_A3. ISO_A3 missed France and Norway because their map codes use exceptional placeholder values. ISO_A3_EH provides harmonized codes that allow these countries to match.
+
+Q4. Africa's Share of World Area
+Web Mercator: 10.2%
+Equal Earth: 22.2%
+Mercator distorts area and enlarges regions near the poles. Europe appears larger relative to Africa, while Africa's share is reduced. Equal Earth is an equal-area projection and represents continental area more accurately.
+
+Q5. Guinea's Solar Share Change (2013–2023)
+Change: Approximately +0.8 percentage points.
+Guinea's change is positive but relatively small. It sits near the lower end of the sequential palette because its increase is smaller than that of countries with larger increases.
+
+Q6. Sequential vs Diverging Palette
+There were 169 map units with calculated changes, and only one country showed a fall. A diverging palette centered on zero is less suitable because almost all changes are positive. A sequential palette better represents the predominantly increasing values.
+
+
+DISTRICT MAPS – ASSIGNMENT 4
+
+Q7. Focus District
+District number (k): 73
+District name: Hyderabad
+
+Q8. Food-Insecure Households
+District: Hyderabad
+Food-insecure share: 14.31%
+Number of households: 232
+Is it below 50 households? No.
+
+Q9. Quantile and Fisher Jenks Classes
+Quantile class: 3
+Fisher Jenks class: 2
+Quantile breaks:
+0.063666, 0.097187, 0.143260, 0.210573, 0.587846
+Fisher–Jenks breaks:
+0.074904, 0.147978, 0.230285, 0.319718, 0.587846
+Hyderabad falls in class 3 under quantile classification and class 2 under Fisher–Jenks. The methods produce different class boundaries because quantiles aim for similar numbers of districts in each class, while Fisher–Jenks minimizes within-class variation.
+
+Q10. Provincial Comparison
+Hyderabad's share: 14.31%
+Sindh's share: 13.8%
+Difference: Approximately +0.5 percentage points.
+The province map gives a general picture but hides variation between districts. Hyderabad has a slightly higher food insecurity share than the provincial average, so the province map does not show its exact situation.
+
+Q11. Household Count and Reliability
+Hyderabad has 232 households which is more than 50. I would color it according to its calculated share but disclose the household count. The reader should interpret the estimate carefully because the number of surveyed households affects its reliability.
+
+
+PART II – LAB EXAM 
+
+Q13. WORLD CHANGE – W1
+Q1. How many map units have a 2018 solar value using the best join key?
+    171 map units.
+
+Q2. What is your focus country's (Guinea's) solar share in 2018?
+    1.031%.
+
+Q3. What is your focus country's (Guinea's) solar share in 2023?
+    0.750%.
+
+Q4. Which projection did you use for the comparison maps?
+    Equal Earth projection (EPSG:8857).
+
+Q5. Which colour palette and colour-scale limits did you use for both maps?
+    YlOrRd colour palette, with shared colour-scale limits of 0–40.
+
+Q6. Compare your actual results with your predictions. Explain why you were right or what you missed. Name the relevant Chapter 7 idea.
+    My prediction that the number of map units would remain approximately the same was correct. The actual number was 171 in 2018 compared with 169 in 2023.       my prediction that Guinea's solar share would be lower in 2018 was incorrect. Guinea's share was 1.031% in 2018 and decreased to 0.750% in 2023. Using the same Equal Earth projection colour palette and colour scale limits makes the two maps directly comparable.  
+
+
+Q14. DISTRICT CHANGE – D1
+
+1. Original threshold: FIES raw score ≥ 4.
+
+2. New threshold: FIES raw score ≥ 5.
+
+3. Focus district: Hyderabad (District Code: 304).
+
+4. Number of households:213 valid FIES-response households.
+
+5. Original weighted food insecurity share:14.31%.
+
+6. New weighted food insecurity share:7.93%.
+
+7. Change in food insecurity share:−6.39 percentage points.
+
+8. Original Fisher Jenks class:Class 2.
+
+9. New Fisher Jenks class:Class 2.
+
+10. Number of districts with fewer than 50 households:7.
+
+11. Prediction comparison:My prediction was correct. Increasing the food insecurity threshold from FIES ≥ 4 to FIES ≥ 5 reduced Hyderabad's weighted food insecurity share from 14.31% to 7.93%. However, its Fisher–Jenks classification remained unchanged at Class 2. This shows that changing the threshold affected the measured food insecurity level but did not change Hyderabad's relative classification.
